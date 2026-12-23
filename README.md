@@ -1,6 +1,6 @@
 # Md. Sobuj Ali — Portfolio
 
-Personal portfolio website hosted on GitHub Pages at [sobuj-here.github.io](https://sobuj-here.github.io/).
+Personal portfolio website hosted on GitHub Pages at [sobuj-here.github.io/Portfolio](https://sobuj-here.github.io/Portfolio/).
 
 ## About This Site
 
