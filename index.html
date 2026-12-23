@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Sobuj Ali — Portfolio &amp; Open Source Projects</title>
+  <meta name="description" content="Portfolio of Md. Sobuj Ali: Android apps, Flutter and web tools, and mathematics resources from Uttara University." />
+  <meta name="theme-color" content="#F6F3EC" />
+
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/309339429?v=4" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">S.</span>
+        <span class="brand-text">
+          <strong data-i18n="brandName">Md. Sobuj Ali</strong>
+          <small data-i18n="brandSub">Mathematics · Uttara University</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#featured" data-i18n="navWork">Selected Work</a>
+        <a href="#catalog" data-i18n="navCatalog">All Repositories</a>
+        <a href="#about" data-i18n="navAbout">About &amp; Stack</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="bn" aria-pressed="false">বাংলা</button>
+        </div>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Switch color theme" title="Switch Paper / Ink theme">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span id="themeLabel" data-i18n="themePaper">Ink</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="mono-tag" data-i18n="heroTag">PORTFOLIO · GITHUB ARCHIVE</span>
+          </p>
+          <h1 data-i18n="heroTitle">Software, offline utilities, and mathematics resources.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            I'm Md. Sobuj Ali, a Mathematics student at Uttara University who builds Android apps, cross-platform tools, and client-side web utilities. Most of my work focuses on keeping data locally on the user's device without accounts, ads, or tracking.
+          </p>
+          <div class="hero-actions">
+            <a href="#featured" class="btn btn-primary" data-i18n="ctaBrowse">Browse Featured Work</a>
+            <a href="https://github.com/sobuj-here" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ctaGithub">GitHub Profile</a>
+            <button type="button" class="btn btn-ghost" id="heroCopyEmail" data-i18n="ctaCopyEmail">Copy Email</button>
+          </div>
+        </div>
+
+        <aside class="dossier-card" aria-label="Developer summary">
+          <div class="dossier-head">
+            <img src="https://avatars.githubusercontent.com/u/309339429?v=4" alt="Md. Sobuj Ali" class="avatar" width="64" height="64" />
+            <div>
+              <h2 class="dossier-name" data-i18n="brandName">Md. Sobuj Ali</h2>
+              <p class="dossier-handle">@sobuj-here</p>
+              <p class="dossier-dept" data-i18n="dossierDept">Dept. of Mathematics, Uttara University</p>
+            </div>
+          </div>
+
+          <dl class="dossier-stats">
+            <div>
+              <dt data-i18n="statReposLabel">Public Repositories</dt>
+              <dd data-i18n="statReposVal">13</dd>
+            </div>
+            <div>
+              <dt data-i18n="statReleasesLabel">Released Apps &amp; Web Tools</dt>
+              <dd data-i18n="statReleasesVal">6</dd>
+            </div>
+            <div>
+              <dt data-i18n="statFocusLabel">Primary Stack</dt>
+              <dd data-i18n="statFocusVal">Kotlin · Flutter · JS · Python</dd>
+            </div>
+            <div>
+              <dt data-i18n="statApproachLabel">Approach</dt>
+              <dd data-i18n="statApproachVal">Offline-First &amp; Client-Side</dd>
+            </div>
+          </dl>
+
+          <div class="dossier-footer">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="dossierStatus">Open to collaboration and practical software projects</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Work -->
+    <section id="featured" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" data-i18n="featuredKicker">01 / SELECTED BUILDS</p>
+            <h2 data-i18n="featuredHeading">Featured Applications &amp; Web Tools</h2>
+          </div>
+          <p class="section-note" data-i18n="featuredNote">
+            Flagship mobile apps and browser utilities with live deployments or installable APK releases.
+          </p>
+        </div>
+
+        <div id="featuredGrid" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- Full 13-Repo Catalog -->
+    <section id="catalog" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" data-i18n="catalogKicker">02 / COMPLETE ARCHIVE</p>
+            <h2 data-i18n="catalogHeading">All 13 Public Repositories</h2>
+          </div>
+          <p class="section-note" data-i18n="catalogNote">
+            Every public project on github.com/sobuj-here—mobile software, web apps, Python scripts, spreadsheets, cover pages, and math slides.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter repositories"></div>
+          <div class="toolbar-right">
+            <label class="search-wrap">
+              <span class="sr-only" data-i18n="searchLabel">Search repositories</span>
+              <input type="search" id="repoSearch" class="search-input" placeholder="Search repositories..." data-i18n-placeholder="searchPlaceholder" />
+            </label>
+            <div class="view-switch" role="group" aria-label="View layout">
+              <button type="button" class="view-btn is-active" data-view="cards" data-i18n="viewCards">Cards</button>
+              <button type="button" class="view-btn" data-view="index" data-i18n="viewIndex">Index</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="catalogContainer" class="catalog-cards"></div>
+        <p id="emptyState" class="empty-state hidden" data-i18n="emptyResults">No repositories match that filter or search term.</p>
+      </div>
+    </section>
+
+    <!-- About & Technical Stack -->
+    <section id="about" class="section">
+      <div class="container about-layout">
+        <div class="about-prose">
+          <p class="section-kicker" data-i18n="aboutKicker">03 / BACKGROUND</p>
+          <h2 data-i18n="aboutHeading">Practical software shaped by everyday needs and mathematics</h2>
+          <p data-i18n="aboutP1">
+            My academic training is in mathematics, and most of the tools in this archive grew out of real problems I ran into as a student—keeping personal accounts accurate on a phone without trusting a third-party cloud, splitting bachelor mess and bazar costs fairly each month, formatting university assignments cleanly, or generating admit cards and CVs directly inside a browser.
+          </p>
+          <p data-i18n="aboutP2">
+            Whether building a Kotlin Media3 player with parametric EQ or a single-file offline HTML utility, I prefer straightforward architectures, local storage or AES-256 encryption where sensitive data is involved, and tools that continue to work when the internet drops.
+          </p>
+        </div>
+
+        <div class="stack-ledger">
+          <div class="stack-group">
+            <h3 data-i18n="stackMobileTitle">Mobile &amp; Cross-Platform</h3>
+            <ul class="stack-list">
+              <li>Kotlin (1.9 / 2.0)</li>
+              <li>Jetpack Compose &amp; Material 3</li>
+              <li>Media3 ExoPlayer</li>
+              <li>Flutter &amp; Dart</li>
+              <li>Android SDK (API 24+)</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3 data-i18n="stackDataTitle">Storage &amp; Security</h3>
+            <ul class="stack-list">
+              <li>Room SQLite</li>
+              <li>Firebase Firestore &amp; Auth</li>
+              <li>AES-256 &amp; PBKDF2</li>
+              <li>BiometricPrompt</li>
+              <li>Browser LocalStorage</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3 data-i18n="stackWebTitle">Web &amp; Scientific Computing</h3>
+            <ul class="stack-list">
+              <li>JavaScript (ES6+)</li>
+              <li>HTML5 Canvas &amp; CSS3</li>
+              <li>Python</li>
+              <li>NumPy &amp; pandas</li>
+              <li>Matplotlib &amp; scikit-learn</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3 data-i18n="stackMathTitle">Mathematics &amp; Coursework</h3>
+            <ul class="stack-list">
+              <li data-i18n="mathTopic1">Partial Differential Equations</li>
+              <li data-i18n="mathTopic2">Complex Analysis</li>
+              <li data-i18n="mathTopic3">Fourier &amp; Laplace Transforms</li>
+              <li data-i18n="mathTopic4">Fluid Dynamics (Boundary Layer)</li>
+              <li data-i18n="mathTopic5">Maple, MATLAB &amp; Mathematica</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-tinted">
+      <div class="container contact-box">
+        <div>
+          <p class="section-kicker" data-i18n="contactKicker">04 / GET IN TOUCH</p>
+          <h2 data-i18n="contactHeading">Questions, feedback, or collaboration</h2>
+          <p class="contact-sub" data-i18n="contactSub">
+            Feel free to reach out by email or open an issue on any repository on GitHub.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <div class="email-pill">
+            <span class="mono-tag">sobuj.here.420@gmail.com</span>
+            <button type="button" class="btn btn-primary btn-sm" id="footerCopyEmail" data-i18n="ctaCopyEmail">Copy Email</button>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:sobuj.here.420@gmail.com" class="btn btn-secondary" data-i18n="ctaSendEmail">Send Email</a>
+            <a href="https://github.com/sobuj-here" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ctaVisitGithub">Visit GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerCopy">© 2026 Md. Sobuj Ali. Source repositories linked above.</p>
+      <a href="#top" class="back-top" data-i18n="backToTop">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="projectModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag" id="modalMeta"></span>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close details">&times;</button>
+      </div>
+
+      <div id="modalMediaWrap" class="modal-media hidden">
+        <img id="modalImage" src="" alt="" loading="lazy" />
+      </div>
+
+      <p id="modalSummary" class="modal-summary"></p>
+
+      <div class="modal-section">
+        <h3 data-i18n="modalHighlightsTitle">What It Includes</h3>
+        <ul id="modalHighlights" class="modal-highlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h3 data-i18n="modalStackTitle">Technologies &amp; Format</h3>
+        <div id="modalTags" class="tag-row"></div>
+      </div>
+
+      <div id="modalLinks" class="modal-links"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
